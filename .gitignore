@@ -1,0 +1,14 @@
+# Documentation & notes
+CLAUDE.md
+IMU_Data_Analysis.ipynb
+plan.md
+technical_readme.md
+NEGATIVE_TEST_RESULTS.md
+
+# Virtual environment
+venv/
+
+# Data folders
+Final/
+Initial/
+Testing_Squat_Data/
